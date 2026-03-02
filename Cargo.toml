@@ -1,0 +1,9 @@
+[workspace]
+members = [
+	"crates/rlc",
+	"crates/rl-lexer",
+	"crates/rl-parser",
+	"crates/rl-codegen",
+	"crates/rl-driver",
+]
+resolver = "2"

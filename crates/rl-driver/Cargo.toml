@@ -1,0 +1,12 @@
+[package]
+name = "rl-driver"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rl-lexer = { path = "../rl-lexer" }
+rl-parser = { path = "../rl-parser" }
+rl-codegen = { path = "../rl-codegen" }
+
+[dev-dependencies]
+tempfile = "3"

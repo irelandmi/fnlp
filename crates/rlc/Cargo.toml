@@ -1,0 +1,8 @@
+[package]
+name = "rlc"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rl-driver = { path = "../rl-driver" }
+clap = { version = "4", features = ["derive"] }

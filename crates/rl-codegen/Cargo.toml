@@ -1,0 +1,10 @@
+[package]
+name = "rl-codegen"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+rl-parser = { path = "../rl-parser" }
+
+[dev-dependencies]
+rl-lexer = { path = "../rl-lexer" }
